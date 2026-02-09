@@ -1,0 +1,7 @@
+/target
+/.env
+/docs/architecture.puml
+/.idea/dataSources.xml
+/.idea/modules.xml
+/.idea/universal_file_storage.iml
+/.idea/vcs.xml
